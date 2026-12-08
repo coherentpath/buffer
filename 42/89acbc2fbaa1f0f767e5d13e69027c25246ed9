@@ -1,0 +1,20 @@
+.github/workflows/ci.yml
+  s_b4d0771e5e3aa6::t_3b376138988423 19,34,43,52
+  s_b4d0771e5e3aa6::t_1d611cccfc6973 15-16
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "4289acbc2fbaa1f0f767e5d13e69027c25246ed9",
+  "prompts": {},
+  "sessions": {
+    "s_b4d0771e5e3aa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "419a414d-4174-4dac-8d27-2ea508a8de19",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Robert Davis <rdavis@movableink.com>"
+    }
+  }
+}
